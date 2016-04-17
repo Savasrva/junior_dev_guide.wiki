@@ -2,7 +2,7 @@
 성능 향상을 위한 SQL 작성법: http://d2.naver.com/helloworld/1155
 
 ## Java
-Java Garbage Collection: http://d2.naver.com/helloworld/1329
+Java Garbage Collection: http://d2.naver.com/helloworld/132\n
 Garbage Collection과 Statement Pool: http://d2.naver.com/helloworld/4717
 Spring-Test-MVC 프로젝트 소개: http://d2.naver.com/helloworld/1341
 Java Reference와 GC: http://d2.naver.com/helloworld/329631
