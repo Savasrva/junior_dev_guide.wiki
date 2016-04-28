@@ -10,7 +10,7 @@ Java의 날짜와 시간 API: http://d2.naver.com/helloworld/645609
 Java HashMap은 어떻게 동작하는가?: http://d2.naver.com/helloworld/831311  
 객체지향 개발 5대 원리 SOLID: http://www.nextree.co.kr/p6960/  
 TDD: https://wikidocs.net/224  
-JPA에 대한 소개, 활용방안, Spring 프레임워크와 통합: http://www.javajigi.net/pages/viewpage.action?pageId=5924
+JPA에 대한 소개, 활용방안, Spring 프레임워크와 통합: http://www.javajigi.net/pages/viewpage.action?pageId=5924  
 Java 자료구조: http://programmingsummaries.tistory.com/57    
 Linked List vs ArrayList: http://www.nextree.co.kr/p6506/   
 스프링: http://ooz.co.kr/170  
